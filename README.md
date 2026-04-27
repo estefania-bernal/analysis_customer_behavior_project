@@ -1,8 +1,9 @@
 # Customer Shopping Behavior Analysis  
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/295df53a-ad87-4982-8e89-146abae0cba4" alt="Main Overview" width="900" style="border-radius: 10px;">
+  <img src="https://github.com/user-attachments/assets/ee0487e0-feba-4c21-88d5-0674b48f0fd2" alt="Main Overview" width="900" style="border-radius: 10px;">
 </p>
+
 
 > **Project Mission:** Transforming raw retail data into actionable business strategy.  
 > This project provides an end-to-end data analysis solution to understand customer purchase patterns. By processing **3,900 transactions**, I uncovered key insights regarding demographics, loyalty, and subscription impact to help drive strategic decisions.
@@ -12,8 +13,9 @@
 ## Solution Overview
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ae0c8eab-7e08-44da-80ba-f2cea4ccab72" alt="Solution Steps" width="700" style="border-radius: 8px;">
+  <img src="https://github.com/user-attachments/assets/e4f29c49-6b8e-4961-adc7-1daf524bdccb" alt="Solution Steps" width="700" style="border-radius: 8px;">
 </p>
+
 
 The solution implements a complete data pipeline to transform raw information into strategic decisions:
 * **Data Engineering:** Cleaning and missing value imputation using **Python (Pandas)**.
@@ -39,13 +41,14 @@ After building the pipeline, I used **Python** to automate feature engineering a
 ### **The Transformation Journey:**
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/da6b607a-4519-4ab2-9c8a-8dbbb61f79ba" alt="Output Demonstration" width="900" style="border-radius: 10px;">
+  <img src="https://github.com/user-attachments/assets/fc170c96-d128-43e0-9428-7c2cf3f425a7" alt="Output Demonstration" width="900" style="border-radius: 10px;">
 </p>
+
 
 After processing the data with Python and structuring it in PostgreSQL, I used SQL to extract strategic insights. The final result is an Interactive Power BI Dashboard designed with UX/UI principles to ensure the data is not just seen, but understood.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/66874716-cec3-430e-8acd-9afee097f45a" alt="Customer Behavior Dashboard" width="900" style="border-radius: 10px; border: 1px solid #eee;">
+  <img src="https://github.com/user-attachments/assets/98b7b345-abaf-49f5-8120-c712e7e3aeb3" alt="Customer Behavior Dashboard" width="900" style="border-radius: 10px; border: 1px solid #eee;">
 </p>
 
 ---
